@@ -1,1 +1,655 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Xingchen Liu | Sichuan University</title></head><body><main><h1>Xingchen Liu</h1><p><strong>刘星辰 · Sichuan University</strong></p><p><strong>Email:</strong> <a href="mailto:lxc-em5158@outlook.com">lxc-em5158@outlook.com</a></p><p><strong>Affiliation:</strong> Sichuan University</p><h2>Research interests</h2><p>Computer vision, image compression, exact replay of local feature pipelines, reproducible feature archives.</p><h2>Current work</h2><ul><li>Observable equivalence and raster repair for exact local-feature replay.</li><li>Bounded scoring changes and dense multiscale readouts.</li><li>Model-specific incremental updates for efficient archival replay.</li></ul><footer>Last updated December 2026.</footer></main></body></html>
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Xingchen Liu — School of Mathematics, Sichuan University</title>
+<meta name="description" content="Xingchen Liu (刘星辰) is at the School of Mathematics, Sichuan University. Selected work in combinatorics, probability, reproducible scientific computing, formal verification, and AI systems.">
+<meta name="author" content="Xingchen Liu">
+<link rel="canonical" href="https://lstar404.github.io/">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="Xingchen Liu — School of Mathematics, Sichuan University">
+<meta property="og:description" content="Selected papers, code, and open-source software in combinatorics, probability, scientific computing, and AI systems.">
+<meta property="og:url" content="https://lstar404.github.io/">
+<meta property="og:image" content="https://lstar404.github.io/avatar.png">
+<meta property="og:image:alt" content="Illustrated avatar of Xingchen Liu">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Xingchen Liu — School of Mathematics, Sichuan University">
+<meta name="twitter:description" content="Selected papers, code, and open-source software in combinatorics, probability, scientific computing, and AI systems.">
+<meta name="theme-color" content="#f7f3ea" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#101714" media="(prefers-color-scheme: dark)">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="apple-touch-icon" href="avatar.png">
+<script>
+  (function () {
+    try {
+      var q = new URLSearchParams(location.search).get("theme");
+      var saved = localStorage.getItem("xl-theme");
+      var prefersDark = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches;
+      var theme = q === "dark" || q === "light" ? q : saved === "dark" || saved === "light" ? saved : prefersDark ? "dark" : "light";
+      document.documentElement.setAttribute("data-theme", theme);
+    } catch (e) {}
+  })();
+</script>
+<style>
+/* ---------- Tokens ---------- */
+:root{
+  color-scheme: light;
+  --bg:#f7f3ea;
+  --bg-soft:#f1ebde;
+  --surface:#fffdf8;
+  --surface-2:#fbf8f1;
+  --ink:#1c2521;
+  --ink-soft:#3f4b45;
+  --muted:#66726b;
+  --line:#ded7c8;
+  --line-strong:#c5bca8;
+  --accent:#1f5c4d;
+  --accent-strong:#163f35;
+  --accent-soft:#e4ede7;
+  --accent-contrast:#fdfbf5;
+  --gold:#956628;
+  --gold-soft:#f1e6d2;
+  --glow-1:rgba(31,92,77,.13);
+  --glow-2:rgba(154,106,46,.10);
+  --header-bg:rgba(247,243,234,.86);
+  --shadow:0 22px 48px -32px rgba(28,45,38,.45);
+  --font-serif:"Iowan Old Style","Palatino Linotype",Palatino,"Book Antiqua",Georgia,"Songti SC","STSong","Noto Serif CJK SC","Source Han Serif SC","SimSun",serif;
+  --font-sans:"Inter","Segoe UI",-apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans SC",sans-serif;
+  --font-mono:"SFMono-Regular","Cascadia Mono","Cascadia Code",Consolas,"Liberation Mono",Menlo,monospace;
+  --font-cjk:"Songti SC","STSong","Noto Serif CJK SC","Source Han Serif SC","SimSun",serif;
+}
+:root[data-theme="dark"]{
+  color-scheme: dark;
+  --bg:#101714;
+  --bg-soft:#131d19;
+  --surface:#17231e;
+  --surface-2:#1b2823;
+  --ink:#ece8dc;
+  --ink-soft:#c7ccc4;
+  --muted:#929f97;
+  --line:#2a3832;
+  --line-strong:#3f5249;
+  --accent:#93cfb9;
+  --accent-strong:#b9e4d3;
+  --accent-soft:#1d342c;
+  --accent-contrast:#0f1c17;
+  --gold:#d9b47f;
+  --gold-soft:#2b261d;
+  --glow-1:rgba(147,207,185,.11);
+  --glow-2:rgba(217,180,127,.07);
+  --header-bg:rgba(16,23,20,.85);
+  --shadow:0 24px 48px -30px rgba(0,0,0,.85);
+}
+
+/* ---------- Base ---------- */
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--font-sans);font-size:16px;line-height:1.65;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}
+img{display:block;max-width:100%}
+a{color:var(--accent);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px;text-decoration-color:var(--line-strong);transition:color .2s ease,text-decoration-color .2s ease}
+a:hover{color:var(--accent-strong);text-decoration-color:currentColor}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:4px}
+::selection{background:var(--accent);color:var(--accent-contrast)}
+p{margin:0}
+h1,h2,h3{text-wrap:balance}
+.wrap{width:min(1160px,calc(100% - 48px));margin-inline:auto}
+.skip-link{position:fixed;top:10px;left:16px;z-index:100;padding:10px 16px;border-radius:10px;background:var(--accent);color:var(--accent-contrast);font-weight:600;text-decoration:none;transform:translateY(-200%)}
+.skip-link:focus{transform:none}
+
+/* ---------- Header ---------- */
+.site-header{position:sticky;top:0;z-index:50;background:var(--header-bg);-webkit-backdrop-filter:blur(14px) saturate(1.15);backdrop-filter:blur(14px) saturate(1.15);border-bottom:1px solid var(--line)}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:18px;height:66px}
+.brand{display:inline-flex;align-items:center;gap:11px;color:var(--ink);text-decoration:none;flex:none}
+.brand:hover{color:var(--ink)}
+.brand-mark{display:grid;place-items:center;width:34px;height:34px;padding-bottom:2px;border-radius:10px;background:var(--accent);color:var(--accent-contrast);font-family:var(--font-cjk);font-size:1.06rem;line-height:1}
+.brand-text{font-family:var(--font-serif);font-size:1.15rem;font-weight:600;letter-spacing:-.005em;white-space:nowrap}
+.header-right{display:flex;align-items:center;gap:10px}
+.nav{display:flex;align-items:center;gap:2px}
+.nav a{padding:8px 12px;border-radius:999px;color:var(--ink-soft);font-size:.88rem;font-weight:500;text-decoration:none;transition:color .2s ease,background .2s ease}
+.nav a:hover{color:var(--ink);background:var(--accent-soft)}
+.theme-toggle{display:grid;place-items:center;width:38px;height:38px;padding:0;border:1px solid var(--line);border-radius:50%;background:transparent;color:var(--ink-soft);cursor:pointer;transition:color .2s ease,border-color .2s ease,background .2s ease}
+.theme-toggle:hover{color:var(--ink);border-color:var(--line-strong);background:var(--surface)}
+.theme-toggle svg{width:17px;height:17px}
+.icon-sun{display:none}
+[data-theme="dark"] .icon-sun{display:block}
+[data-theme="dark"] .icon-moon{display:none}
+
+/* ---------- Hero ---------- */
+.hero{position:relative;overflow:hidden;padding:clamp(56px,7vw,92px) 0 clamp(56px,7vw,88px)}
+.hero::before{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(52% 82% at 88% 8%,var(--glow-1) 0%,transparent 64%),radial-gradient(46% 72% at 2% 96%,var(--glow-2) 0%,transparent 64%)}
+.hero-grid{position:relative;z-index:1;display:grid;grid-template-columns:minmax(0,1.5fr) minmax(280px,336px);gap:clamp(40px,6vw,80px);align-items:center}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;margin-bottom:24px;font-family:var(--font-mono);font-size:.75rem;letter-spacing:.12em;text-transform:uppercase;color:var(--accent)}
+.eyebrow::before{content:"";width:26px;height:1px;background:currentColor}
+h1{margin:0;font-family:var(--font-serif);font-weight:500;font-size:clamp(2.75rem,6.2vw,4.5rem);line-height:1.02;letter-spacing:-.024em}
+h1 .cjk{display:inline-block;margin-left:.16em;vertical-align:.22em;font-family:var(--font-cjk);font-size:.38em;font-weight:400;letter-spacing:.12em;color:var(--muted);white-space:nowrap}
+.lead{max-width:35em;margin-top:24px;font-size:clamp(1.08rem,1.45vw,1.24rem);line-height:1.62;color:var(--ink-soft)}
+.lead strong{color:var(--ink);font-weight:600}
+.hero-actions{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-top:32px}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:11px 18px;border:1px solid var(--line-strong);border-radius:999px;background:transparent;color:var(--ink);font-family:var(--font-sans);font-size:.88rem;font-weight:600;line-height:1.2;text-decoration:none;cursor:pointer;transition:transform .2s ease,border-color .2s ease,background .2s ease,color .2s ease}
+.btn:hover{color:var(--accent);border-color:var(--accent);text-decoration:none;transform:translateY(-1px)}
+.btn-primary{background:var(--accent);border-color:var(--accent);color:var(--accent-contrast)}
+.btn-primary:hover{background:var(--accent-strong);border-color:var(--accent-strong);color:var(--accent-contrast)}
+.btn .arr{font-family:var(--font-mono);font-size:.82em;opacity:.8}
+
+.profile-card{position:relative;background:var(--surface);border:1px solid var(--line);border-radius:22px;padding:30px 26px 20px;box-shadow:var(--shadow)}
+.profile-card::before{content:"";position:absolute;top:0;left:26px;right:26px;height:3px;border-radius:0 0 4px 4px;background:linear-gradient(90deg,var(--accent),var(--gold))}
+.profile-top{display:flex;align-items:center;gap:16px}
+.avatar{flex:none;width:80px;height:80px;border-radius:50%;object-fit:cover;border:2px solid var(--surface);box-shadow:0 0 0 1px var(--line-strong),0 12px 26px -14px rgba(20,35,28,.5)}
+.profile-name{margin:0;font-family:var(--font-serif);font-size:1.34rem;font-weight:600;line-height:1.2;letter-spacing:-.012em}
+.profile-zh{margin-top:3px;font-family:var(--font-cjk);font-size:.95rem;letter-spacing:.16em;color:var(--muted)}
+.profile-aff{margin-top:18px;padding-top:16px;border-top:1px dashed var(--line);font-size:.92rem;line-height:1.55;color:var(--ink-soft)}
+.profile-links{margin:14px 0 0}
+.profile-links div{display:flex;align-items:baseline;justify-content:space-between;gap:14px;padding:9px 0;border-top:1px solid var(--line)}
+.profile-links div:first-child{border-top:0;padding-top:4px}
+.profile-links dt{flex:none;font-family:var(--font-mono);font-size:.66rem;letter-spacing:.13em;text-transform:uppercase;color:var(--muted)}
+.profile-links dd{margin:0;min-width:0;text-align:right;font-size:.85rem;overflow-wrap:anywhere}
+.profile-links dd a{color:var(--ink);text-decoration:none;border-bottom:1px solid var(--line-strong);padding-bottom:1px;transition:color .2s ease,border-color .2s ease}
+.profile-links dd a:hover{color:var(--accent);border-color:var(--accent)}
+
+/* ---------- Sections ---------- */
+.section{border-top:1px solid var(--line);padding:clamp(64px,7.5vw,100px) 0;scroll-margin-top:66px}
+.section-grid{display:grid;grid-template-columns:minmax(0,252px) minmax(0,1fr);gap:clamp(36px,6vw,76px);align-items:start}
+.section-head{position:sticky;top:98px}
+.kicker{display:flex;align-items:center;gap:10px;margin-bottom:16px;font-family:var(--font-mono);font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--accent)}
+.kicker::before{content:"";width:22px;height:1px;background:currentColor}
+h2{margin:0;font-family:var(--font-serif);font-weight:500;font-size:clamp(1.9rem,2.8vw,2.45rem);line-height:1.1;letter-spacing:-.018em}
+.section-lede{margin-top:18px;font-size:.94rem;line-height:1.7;color:var(--ink-soft)}
+
+/* ---------- Research ---------- */
+.research-content{display:grid;gap:36px;padding-top:6px}
+.mini-head{display:flex;align-items:center;gap:12px;margin:0 0 16px;font-family:var(--font-mono);font-size:.7rem;font-weight:500;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.mini-head::after{content:"";flex:1;height:1px;background:var(--line)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:0;padding:0;list-style:none}
+.chips li{padding:7px 13px;border:1px solid var(--line);border-radius:999px;background:var(--surface-2);font-size:.87rem;line-height:1.35;color:var(--ink-soft)}
+.current-list{margin:0;padding:0;list-style:none}
+.current-list li{display:grid;grid-template-columns:32px minmax(0,1fr);gap:12px;align-items:baseline;padding:14px 0;border-top:1px solid var(--line)}
+.current-list li:last-child{border-bottom:1px solid var(--line)}
+.current-list .n{font-family:var(--font-mono);font-size:.72rem;letter-spacing:.05em;color:var(--accent)}
+.current-list p{font-size:.96rem;line-height:1.6;color:var(--ink-soft)}
+
+/* ---------- Papers ---------- */
+.paper{display:grid;grid-template-columns:104px minmax(0,1fr);gap:22px;padding:26px 0}
+.paper + .paper{border-top:1px solid var(--line)}
+.paper-meta{display:flex;flex-direction:column;align-items:flex-start;gap:9px;padding-top:5px}
+.paper-date{font-family:var(--font-mono);font-size:.73rem;letter-spacing:.03em;color:var(--muted);white-space:nowrap}
+.badge{display:inline-block;padding:4px 7px 3px;border-radius:5px;background:var(--accent-soft);color:var(--accent);font-family:var(--font-mono);font-size:.6rem;letter-spacing:.09em;text-transform:uppercase;line-height:1.25}
+.paper h3{margin:0;font-family:var(--font-serif);font-weight:600;font-size:clamp(1.2rem,1.85vw,1.42rem);line-height:1.3;letter-spacing:-.008em}
+.paper h3 a{color:var(--ink);text-decoration:none;background-image:linear-gradient(var(--accent),var(--accent));background-repeat:no-repeat;background-position:0 100%;background-size:0% 1.5px;padding-bottom:2px;transition:color .2s ease,background-size .3s ease}
+.paper h3 a:hover{color:var(--accent);background-size:100% 1.5px}
+.paper-authors{margin-top:8px;font-size:.84rem;letter-spacing:.01em;color:var(--muted)}
+.paper-desc{margin-top:9px;max-width:68ch;font-size:.94rem;line-height:1.68;color:var(--ink-soft)}
+.paper-foot{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 20px;margin-top:14px}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin:0;padding:0;list-style:none}
+.tags li{padding:3px 7px;border:1px solid var(--line);border-radius:5px;font-family:var(--font-mono);font-size:.66rem;line-height:1.35;letter-spacing:.01em;color:var(--muted)}
+.doc-links{display:flex;flex-wrap:wrap;align-items:center;gap:2px 14px;margin:0;padding:0;list-style:none}
+.doc-links a{font-size:.82rem;font-weight:600;line-height:1.4;text-decoration:none;color:var(--accent);white-space:nowrap}
+.doc-links a:hover{text-decoration:underline;text-underline-offset:3px}
+a.external::after{content:"↗";display:inline-block;margin-left:3px;font-family:var(--font-mono);font-size:.72em;opacity:.55;transform:translateY(-.05em)}
+
+/* ---------- Software ---------- */
+.software{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.card{position:relative;display:flex;flex-direction:column;min-height:250px;padding:24px 24px 20px;border:1px solid var(--line);border-radius:18px;background:var(--surface);color:inherit;text-decoration:none;transition:transform .25s ease,border-color .25s ease,box-shadow .25s ease}
+.card:hover{transform:translateY(-3px);border-color:var(--line-strong);box-shadow:var(--shadow)}
+.card-kind{display:block;margin-bottom:12px;font-family:var(--font-mono);font-size:.64rem;letter-spacing:.13em;text-transform:uppercase;color:var(--muted)}
+.card h3{margin:0;font-family:var(--font-serif);font-weight:600;font-size:1.34rem;line-height:1.25;letter-spacing:-.01em}
+.card h3 a{color:inherit;text-decoration:none;transition:color .2s ease}
+.card h3 a:hover{color:var(--accent)}
+.card h3 .zh{margin-left:.28em;font-family:var(--font-cjk);font-size:.84em;font-weight:400;letter-spacing:.08em;color:var(--muted)}
+.card p{flex:1;margin-top:10px;font-size:.9rem;line-height:1.68;color:var(--ink-soft)}
+.card-foot{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 14px;margin-top:18px;padding-top:13px;border-top:1px dashed var(--line)}
+.card .tags li{padding:2px 6px;font-size:.62rem}
+.card .doc-links a{font-size:.79rem}
+.card-cta{justify-content:space-between;overflow:hidden;border-color:transparent;background:linear-gradient(150deg,var(--accent) 0%,var(--accent-strong) 100%);color:var(--accent-contrast)}
+:root[data-theme="dark"] .card-cta{background:linear-gradient(150deg,#214134 0%,#172d25 100%);color:#eef4ee}
+.card-cta:hover{border-color:transparent;color:var(--accent-contrast);text-decoration:none}
+:root[data-theme="dark"] .card-cta:hover{color:#eef4ee}
+.card-cta::after{content:"↗";position:absolute;right:-16px;bottom:-62px;font-family:var(--font-serif);font-size:10rem;line-height:1;color:rgba(253,251,245,.075);pointer-events:none}
+.card-cta .card-kind{color:rgba(253,251,245,.72)}
+.card-cta h3{margin-top:2px;font-size:1.6rem;color:inherit}
+.card-cta p{flex:none;font-size:.92rem;color:rgba(253,251,245,.84)}
+.card-cta-link{display:inline-flex;align-items:center;gap:8px;align-self:flex-start;margin-top:16px;padding:9px 15px;border:1px solid rgba(253,251,245,.35);border-radius:999px;font-size:.82rem;font-weight:600}
+.card-cta:hover .card-cta-link{background:rgba(253,251,245,.14);border-color:rgba(253,251,245,.6)}
+
+/* ---------- Contact ---------- */
+.contact-card{background:var(--surface);border:1px solid var(--line);border-radius:22px;padding:clamp(24px,3.6vw,38px);box-shadow:var(--shadow)}
+.contact-row{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:18px}
+.mini-label{margin-bottom:8px;font-family:var(--font-mono);font-size:.66rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.contact-email{font-family:var(--font-serif);font-weight:500;font-size:clamp(1.3rem,3vw,2.1rem);line-height:1.25;letter-spacing:-.01em;color:var(--ink);text-decoration:none;border-bottom:1px solid var(--line-strong);padding-bottom:3px;overflow-wrap:anywhere;transition:color .2s ease,border-color .2s ease}
+.contact-email:hover{color:var(--accent);border-color:var(--accent)}
+.copy-btn{flex:none;padding:9px 16px;border:1px solid var(--line-strong);border-radius:999px;background:transparent;color:var(--ink-soft);font-family:var(--font-mono);font-size:.68rem;letter-spacing:.1em;text-transform:uppercase;cursor:pointer;transition:border-color .2s ease,color .2s ease,background .2s ease}
+.copy-btn:hover{border-color:var(--accent);color:var(--accent)}
+.copy-btn.is-copied{background:var(--accent);border-color:var(--accent);color:var(--accent-contrast)}
+.contact-links{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px;padding-top:22px;border-top:1px dashed var(--line)}
+
+/* ---------- Footer ---------- */
+.site-footer{border-top:1px solid var(--line);padding:26px 0 34px;font-size:.8rem;color:var(--muted)}
+.footer-inner{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px}
+.site-footer a{color:var(--muted)}
+
+/* ---------- Reduced motion ---------- */
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation-duration:.01ms !important;animation-delay:0ms !important;animation-iteration-count:1 !important;transition-duration:.01ms !important}
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width:980px){
+  .hero-grid{grid-template-columns:1fr;gap:36px}
+  .profile-card{max-width:420px}
+  .section-grid{grid-template-columns:1fr;gap:30px}
+  .section-head{position:static;max-width:640px}
+}
+@media (max-width:760px){
+  .nav{display:none}
+  .paper{grid-template-columns:1fr;gap:12px;padding:22px 0}
+  .paper-meta{flex-direction:row;align-items:center;gap:10px;padding-top:0}
+  .software{grid-template-columns:1fr}
+  .card{min-height:0}
+}
+@media (max-width:520px){
+  .wrap{width:calc(100% - 32px)}
+  .header-inner{height:60px}
+  .brand-text{font-size:1.05rem}
+  .eyebrow{max-width:100%;gap:8px;font-size:.64rem;letter-spacing:.08em}
+  .eyebrow::before{flex:none;width:18px}
+  .hero-actions{gap:8px}
+  .btn{padding:10px 15px;font-size:.84rem}
+  .profile-card{padding:26px 20px 18px}
+  .profile-card::before{left:20px;right:20px}
+  .paper-foot{flex-direction:column;align-items:flex-start}
+  .contact-row{align-items:flex-start;flex-direction:column}
+}
+
+/* ---------- Print ---------- */
+@media print{
+  .site-header,.hero-actions,.copy-btn,.skip-link{display:none !important}
+  body{background:#fff;color:#000}
+  .section{padding:22px 0;border-color:#bbb}
+  .section-head{position:static}
+  .card,.profile-card,.contact-card{box-shadow:none;break-inside:avoid}
+  .paper{break-inside:avoid}
+  a{color:#000}
+  .card-cta{background:#eee !important;color:#000 !important}
+}
+</style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","name":"Xingchen Liu","alternateName":"刘星辰","url":"https://lstar404.github.io/","image":"https://lstar404.github.io/avatar.png","email":"mailto:lxc-em5158@outlook.com","affiliation":{"@type":"CollegeOrUniversity","name":"Sichuan University","department":"School of Mathematics"},"sameAs":["https://github.com/LStar404","https://lstar404.github.io/hoshi-journal/"],"knowsAbout":["Combinatorics","Probability","Statistical mechanics","Scientific computing","Formal verification","Computer vision","Image compression","LLM agents"]}
+</script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="#top" aria-label="Xingchen Liu — back to top">
+      <span class="brand-mark" aria-hidden="true">刘</span>
+      <span class="brand-text">Xingchen Liu</span>
+    </a>
+    <div class="header-right">
+      <nav class="nav" aria-label="Primary">
+        <a href="#research">Research</a>
+        <a href="#papers">Papers</a>
+        <a href="#software">Software</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Switch color theme" title="Switch color theme">
+        <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.6 14.3A8.7 8.7 0 0 1 9.7 3.4a8.7 8.7 0 1 0 10.9 10.9Z"/></svg>
+        <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4.1"/><path d="M12 2.6v2.3M12 19.1v2.3M21.4 12h-2.3M4.9 12H2.6M18.6 5.4l-1.6 1.6M7 17l-1.6 1.6M18.6 18.6 17 17M7 7 5.4 5.4"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <p class="eyebrow">School of Mathematics · Sichuan University</p>
+        <h1>Xingchen Liu <span class="cjk" lang="zh-CN">刘星辰</span></h1>
+        <p class="lead">I work across <strong>combinatorics</strong>, <strong>probability</strong>, and <strong>reproducible scientific computing</strong> — and build open tools for research and AI agents.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#papers">Papers &amp; preprints <span class="arr" aria-hidden="true">↓</span></a>
+          <a class="btn" href="https://github.com/LStar404" target="_blank" rel="noopener">GitHub <span class="arr" aria-hidden="true">↗</span></a>
+          <a class="btn" href="#contact">Get in touch <span class="arr" aria-hidden="true">→</span></a>
+        </div>
+      </div>
+      <aside class="profile-card" aria-label="Profile">
+        <div class="profile-top">
+          <img class="avatar" src="avatar.png" width="80" height="80" alt="Illustrated avatar of Xingchen Liu">
+          <div>
+            <p class="profile-name">Xingchen Liu</p>
+            <p class="profile-zh" lang="zh-CN">刘星辰</p>
+          </div>
+        </div>
+        <p class="profile-aff">School of Mathematics<br>Sichuan University</p>
+        <dl class="profile-links">
+          <div><dt>Email</dt><dd><a href="mailto:lxc-em5158@outlook.com">lxc-em5158@outlook.com</a></dd></div>
+          <div><dt>GitHub</dt><dd><a href="https://github.com/LStar404" target="_blank" rel="noopener">@LStar404</a></dd></div>
+          <div><dt>Blog</dt><dd><a href="https://lstar404.github.io/hoshi-journal/" target="_blank" rel="noopener"><span lang="zh-CN">星间小记</span> <span aria-hidden="true">↗</span></a></dd></div>
+        </dl>
+      </aside>
+    </div>
+  </section>
+
+  <section class="section" id="research">
+    <div class="wrap section-grid">
+      <header class="section-head">
+        <p class="kicker">01 — Research</p>
+        <h2>Research</h2>
+        <p class="section-lede">I am drawn to questions that can be stated cleanly and checked publicly — asymptotic enumeration, random structures, numerical PDEs, and the evidence behind each claim. I also work on computer vision and image compression.</p>
+      </header>
+      <div class="research-content">
+        <div>
+          <h3 class="mini-head">Research interests</h3>
+          <ul class="chips">
+            <li>Hamiltonian paths in tournaments</li>
+            <li>Random recursive trees &amp; Lee–Yang zeros</li>
+            <li>Lean 4 formal verification</li>
+            <li>Reproducible numerical PDEs</li>
+            <li>Computer vision</li>
+            <li>Image compression</li>
+            <li>Exact replay of local feature pipelines</li>
+            <li>Reproducible feature archives</li>
+            <li>LLM-agent evaluation</li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="mini-head">Current work</h3>
+          <ol class="current-list">
+            <li><span class="n" aria-hidden="true">01</span><p>Observable equivalence and raster repair for exact local-feature replay.</p></li>
+            <li><span class="n" aria-hidden="true">02</span><p>Bounded scoring changes and dense multiscale readouts.</p></li>
+            <li><span class="n" aria-hidden="true">03</span><p>Model-specific incremental updates for efficient archival replay.</p></li>
+          </ol>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="papers">
+    <div class="wrap section-grid">
+      <header class="section-head">
+        <p class="kicker">02 — Papers</p>
+        <h2>Papers &amp; preprints</h2>
+        <p class="section-lede">Manuscripts hosted on GitHub with code, data, and audit trails. All are preprints, working papers, or technical notes rather than peer-reviewed publications; comments are welcome.</p>
+      </header>
+      <div class="papers">
+
+        <article class="paper">
+          <div class="paper-meta"><time class="paper-date" datetime="2026-11">Nov 2026</time><span class="badge">Manuscript</span></div>
+          <div>
+            <h3><a class="external" href="https://github.com/LStar404/tournament-hamiltonian-counts-20261028/blob/main/manuscripts/02_combined.en.pdf" target="_blank" rel="noopener">Quantitative Hamiltonian path counts and degree stability</a></h3>
+            <p class="paper-authors">Xingchen Liu &amp; Xiangyu Ye</p>
+            <p class="paper-desc">A uniform-in-order expansion P(n) = (L + O(1/n)) μ<sub>n</sub> for the maximum number of directed Hamiltonian paths in a tournament, with degree-stability bounds for near-extremal tournaments, a Wormald angular Hessian derivation, and Lean 4 stability endpoints added in December 2026.</p>
+            <div class="paper-foot">
+              <ul class="tags"><li>Combinatorics</li><li>Lean 4</li></ul>
+              <ul class="doc-links">
+                <li><a class="external" href="https://github.com/LStar404/tournament-hamiltonian-counts-20261028/blob/main/manuscripts/02_combined.en.pdf" target="_blank" rel="noopener">PDF</a></li>
+                <li><a class="external" href="https://github.com/LStar404/tournament-hamiltonian-counts-20261028/blob/main/manuscripts/01_combined.zh.pdf" target="_blank" rel="noopener">中文 PDF</a></li>
+                <li><a class="external" href="https://github.com/LStar404/tournament-hamiltonian-counts-20261028/blob/main/manuscripts/09_technical_appendix.en.pdf" target="_blank" rel="noopener">Appendix</a></li>
+                <li><a class="external" href="https://github.com/LStar404/tournament-hamiltonian-counts-20261028" target="_blank" rel="noopener">Code</a></li>
+              </ul>
+            </div>
+          </div>
+        </article>
+
+        <article class="paper">
+          <div class="paper-meta"><time class="paper-date" datetime="2026-10">Oct 2026</time><span class="badge">Preprint</span></div>
+          <div>
+            <h3><a class="external" href="https://github.com/LStar404/tournament-hamiltonian-paths/blob/main/papers/tournament_hamilton_paths_en.pdf" target="_blank" rel="noopener">Constant-factor bounds for Hamiltonian paths in tournaments</a></h3>
+            <p class="paper-authors">Xingchen Liu &amp; Xiangyu Ye</p>
+            <p class="paper-desc">Lower and upper bounds on the maximum number of directed Hamiltonian paths, with leading constants within 0.05% of each other, plus a Lean 4 formalization of the main bound and the computational diagnostics behind it.</p>
+            <div class="paper-foot">
+              <ul class="tags"><li>Combinatorics</li><li>Lean 4</li></ul>
+              <ul class="doc-links">
+                <li><a class="external" href="https://github.com/LStar404/tournament-hamiltonian-paths/blob/main/papers/tournament_hamilton_paths_en.pdf" target="_blank" rel="noopener">PDF</a></li>
+                <li><a class="external" href="https://github.com/LStar404/tournament-hamiltonian-paths/blob/main/papers/tournament_hamilton_paths_zh.pdf" target="_blank" rel="noopener">中文 PDF</a></li>
+                <li><a class="external" href="https://github.com/LStar404/tournament-hamiltonian-paths" target="_blank" rel="noopener">Code</a></li>
+                <li><a class="external" href="https://doi.org/10.5281/zenodo.23288896" target="_blank" rel="noopener">DOI</a></li>
+              </ul>
+            </div>
+          </div>
+        </article>
+
+        <article class="paper">
+          <div class="paper-meta"><time class="paper-date" datetime="2026-11">Nov 2026</time><span class="badge">Manuscript</span></div>
+          <div>
+            <h3><a class="external" href="https://github.com/LStar404/tournament-impossibility/blob/main/paper/nonalgebra_en.pdf" target="_blank" rel="noopener">Non-algebraicity of the Extremal Hamiltonian Path Sequence and Formula Restrictions</a></h3>
+            <p class="paper-authors">Xingchen Liu</p>
+            <p class="paper-desc">A companion paper and Lean 4 formalization of non-algebraicity and formula restrictions for the extremal Hamiltonian-path counting sequence. The current snapshot machine-checks 564 modules and 7,979 declarations.</p>
+            <div class="paper-foot">
+              <ul class="tags"><li>Combinatorics</li><li>Lean 4</li></ul>
+              <ul class="doc-links">
+                <li><a class="external" href="https://github.com/LStar404/tournament-impossibility/blob/main/paper/nonalgebra_en.pdf" target="_blank" rel="noopener">PDF</a></li>
+                <li><a class="external" href="https://github.com/LStar404/tournament-impossibility/blob/main/paper/nonalgebra_zh.pdf" target="_blank" rel="noopener">中文 PDF</a></li>
+                <li><a class="external" href="https://github.com/LStar404/tournament-impossibility" target="_blank" rel="noopener">Code</a></li>
+              </ul>
+            </div>
+          </div>
+        </article>
+
+        <article class="paper">
+          <div class="paper-meta"><time class="paper-date" datetime="2026-11">Nov 2026</time><span class="badge">Manuscript</span></div>
+          <div>
+            <h3><a class="external" href="https://github.com/LStar404/ising-across-scales/blob/main/output/pdf/ising_across_scales_en.pdf" target="_blank" rel="noopener">Magnetic Response and Lee–Yang Zeros Across Scales on Random Recursive Trees</a></h3>
+            <p class="paper-authors">Xingchen Liu</p>
+            <p class="paper-desc">For the ferromagnetic Ising model on uniform random recursive trees, susceptibility can diverge while spontaneous magnetisation vanishes. The paper links this response to Lee–Yang zeros across scales, with bilingual manuscripts, numerical modules, and audit records.</p>
+            <div class="paper-foot">
+              <ul class="tags"><li>Probability</li><li>Statistical mechanics</li></ul>
+              <ul class="doc-links">
+                <li><a class="external" href="https://github.com/LStar404/ising-across-scales/blob/main/output/pdf/ising_across_scales_en.pdf" target="_blank" rel="noopener">PDF</a></li>
+                <li><a class="external" href="https://github.com/LStar404/ising-across-scales/blob/main/output/pdf/ising_across_scales_zh.pdf" target="_blank" rel="noopener">中文 PDF</a></li>
+                <li><a class="external" href="https://github.com/LStar404/ising-across-scales" target="_blank" rel="noopener">Code</a></li>
+              </ul>
+            </div>
+          </div>
+        </article>
+
+        <article class="paper">
+          <div class="paper-meta"><time class="paper-date" datetime="2026-11">Nov 2026</time><span class="badge">Report</span></div>
+          <div>
+            <h3><a class="external" href="https://github.com/LStar404/rfm-navier-stokes-research/blob/main/outputs/RFM_NS_English_Manuscript.pdf" target="_blank" rel="noopener">Random Feature Galerkin Methods for Accuracy-Matched Incompressible Flow: Discretization, GPU Kernels, and End-to-End Performance</a></h3>
+            <p class="paper-authors">Xingchen Liu</p>
+            <p class="paper-desc">A reproducible study of random-feature Galerkin, Legendre–Galerkin, and radial fourth-order finite-difference solvers for Re = 100 cylinder flow — with frozen protocols, raw data, and the timing campaigns that did not pass acceptance.</p>
+            <div class="paper-foot">
+              <ul class="tags"><li>Scientific computing</li><li>Reproducibility</li></ul>
+              <ul class="doc-links">
+                <li><a class="external" href="https://github.com/LStar404/rfm-navier-stokes-research/blob/main/outputs/RFM_NS_English_Manuscript.pdf" target="_blank" rel="noopener">PDF</a></li>
+                <li><a class="external" href="https://github.com/LStar404/rfm-navier-stokes-research/blob/main/outputs/RFM_NS_%E4%B8%AD%E6%96%87%E8%AE%BA%E6%96%87.pdf" target="_blank" rel="noopener">中文 PDF</a></li>
+                <li><a class="external" href="https://github.com/LStar404/rfm-navier-stokes-research" target="_blank" rel="noopener">Code</a></li>
+              </ul>
+            </div>
+          </div>
+        </article>
+
+        <article class="paper">
+          <div class="paper-meta"><time class="paper-date" datetime="2026-11">Nov 2026</time><span class="badge">Draft</span></div>
+          <div>
+            <h3><a class="external" href="https://github.com/LStar404/rare-common-shock-detection/blob/main/rare-common-shock-detection.pdf" target="_blank" rel="noopener">Rare Common-Shock Detection from Binary Snapshots: Minimum Cover Order and Optimal Inspection</a></h3>
+            <p class="paper-authors">Xingchen Liu</p>
+            <p class="paper-desc">Comparing two global shock rates from a single binary snapshot while matching one-dimensional marginals: how the minimum cover order controls Hellinger separation and the optimal inspection time.</p>
+            <div class="paper-foot">
+              <ul class="tags"><li>Probability</li><li>Statistics</li></ul>
+              <ul class="doc-links">
+                <li><a class="external" href="https://github.com/LStar404/rare-common-shock-detection/blob/main/rare-common-shock-detection.pdf" target="_blank" rel="noopener">PDF</a></li>
+                <li><a class="external" href="https://github.com/LStar404/rare-common-shock-detection" target="_blank" rel="noopener">Code</a></li>
+              </ul>
+            </div>
+          </div>
+        </article>
+
+        <article class="paper">
+          <div class="paper-meta"><time class="paper-date" datetime="2026-12">Dec 2026</time><span class="badge">Working paper</span></div>
+          <div>
+            <h3><a class="external" href="https://github.com/LStar404/agent-skill-composition/blob/master/PAPER.md" target="_blank" rel="noopener">When Is Skill Lift Identifiable? Measurement Hazards in Prompt-Level Agent Evaluation</a></h3>
+            <p class="paper-authors">Xingchen Liu</p>
+            <p class="paper-desc">Five measurement failure modes behind reported gains from prompt-level skill documents, each paired with a detector — tested through an audit of 9,420 released SkillsBench rows and a 2⁴ factorial with 1,200 rollouts.</p>
+            <div class="paper-foot">
+              <ul class="tags"><li>Agent evaluation</li></ul>
+              <ul class="doc-links">
+                <li><a class="external" href="https://github.com/LStar404/agent-skill-composition/blob/master/PAPER.md" target="_blank" rel="noopener">Paper</a></li>
+                <li><a class="external" href="https://github.com/LStar404/agent-skill-composition/blob/master/RESULTS.md" target="_blank" rel="noopener">Results</a></li>
+                <li><a class="external" href="https://github.com/LStar404/agent-skill-composition" target="_blank" rel="noopener">Code</a></li>
+              </ul>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="software">
+    <div class="wrap section-grid">
+      <header class="section-head">
+        <p class="kicker">03 — Software</p>
+        <h2>Open source</h2>
+        <p class="section-lede">Tools I built for research and writing — mostly local-first, all public on GitHub. Issues and pull requests are welcome.</p>
+      </header>
+      <div class="software">
+
+        <article class="card">
+          <span class="card-kind">Study workspace</span>
+          <h3><a class="external" href="https://github.com/LStar404/lodestar" target="_blank" rel="noopener">Lodestar <span class="zh" lang="zh-CN">星引</span></a></h3>
+          <p>A local-first study workspace that turns textbook and lecture PDFs into modular, page-anchored Markdown/LaTeX notes — with knowledge maps, review exports for Obsidian and Anki, and a template studio.</p>
+          <div class="card-foot">
+            <ul class="tags"><li>Python</li><li>Local-first</li><li>Study tools</li></ul>
+            <ul class="doc-links"><li><a class="external" href="https://github.com/LStar404/lodestar" target="_blank" rel="noopener">Code</a></li></ul>
+          </div>
+        </article>
+
+        <article class="card">
+          <span class="card-kind">PDF optimizer</span>
+          <h3><a class="external" href="https://github.com/LStar404/pdf-compact" target="_blank" rel="noopener">pdfcompact</a></h3>
+          <p>Pure-Python PDF compression that removes structural redundancy — duplicate TrueType subsets, repeated CMaps, redundant object streams — without rasterising text. On its reference file: 122.64 MB → 17.99 MB (−85.3%).</p>
+          <div class="card-foot">
+            <ul class="tags"><li>Python</li><li>PDF</li><li>MIT</li></ul>
+            <ul class="doc-links"><li><a class="external" href="https://github.com/LStar404/pdf-compact" target="_blank" rel="noopener">Code</a></li></ul>
+          </div>
+        </article>
+
+        <article class="card">
+          <span class="card-kind">Multi-model plugin</span>
+          <h3><a class="external" href="https://github.com/LStar404/dsh-tool-ai-assist" target="_blank" rel="noopener">dsh-tool-ai-assist</a></h3>
+          <p>A DeepSeek Harness plugin for two-model workflows: consult an external model on architecture, derivations, or code review while the main agent keeps its local tools. Includes workspace-only egress checks and secret scanning.</p>
+          <div class="card-foot">
+            <ul class="tags"><li>JavaScript</li><li>DSH plugin</li><li>MIT</li></ul>
+            <ul class="doc-links"><li><a class="external" href="https://github.com/LStar404/dsh-tool-ai-assist" target="_blank" rel="noopener">Code</a></li></ul>
+          </div>
+        </article>
+
+        <article class="card">
+          <span class="card-kind">Agent memory</span>
+          <h3><a class="external" href="https://github.com/LStar404/agent-memory-persistence" target="_blank" rel="noopener">Experience Loops</a></h3>
+          <p>A research prototype for memory that lasts: experiences, cares, self-chosen intentions, and self-explanation are kept separately so an agent’s present can stay continuous with its past. Browser demo and write-up included.</p>
+          <div class="card-foot">
+            <ul class="tags"><li>Python</li><li>LLM agents</li><li>Demo</li></ul>
+            <ul class="doc-links">
+              <li><a class="external" href="https://experience-loops-8c3b86.lxcem5158.chatgpt.site/?lang=en" target="_blank" rel="noopener">Live demo</a></li>
+              <li><a class="external" href="https://github.com/LStar404/agent-memory-persistence/blob/main/docs/story-writing-continuity-across-encounters.md" target="_blank" rel="noopener">Write-up</a></li>
+              <li><a class="external" href="https://github.com/LStar404/agent-memory-persistence" target="_blank" rel="noopener">Code</a></li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="card">
+          <span class="card-kind">Writing space</span>
+          <h3><a class="external" href="https://lstar404.github.io/hoshi-journal/" target="_blank" rel="noopener">Hoshi Journal <span class="zh" lang="zh-CN">星间小记</span></a></h3>
+          <p>A local-first personal blog and writing desk with a freely adjustable palette. Markdown, TeX, and sandboxed HTML render live; posts stay in the browser with import/export and backups.</p>
+          <div class="card-foot">
+            <ul class="tags"><li>JavaScript</li><li>Local-first</li><li>Blog</li></ul>
+            <ul class="doc-links">
+              <li><a class="external" href="https://lstar404.github.io/hoshi-journal/" target="_blank" rel="noopener">Live site</a></li>
+              <li><a class="external" href="https://github.com/LStar404/hoshi-journal" target="_blank" rel="noopener">Code</a></li>
+            </ul>
+          </div>
+        </article>
+
+        <a class="card card-cta" href="https://github.com/LStar404" target="_blank" rel="noopener">
+          <span class="card-kind">Everything else</span>
+          <h3>More on GitHub</h3>
+          <p>Smaller utilities, research forks, and the full commit history — all at github.com/LStar404.</p>
+          <span class="card-cta-link">Visit profile <span aria-hidden="true">↗</span></span>
+        </a>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="contact">
+    <div class="wrap section-grid">
+      <header class="section-head">
+        <p class="kicker">04 — Contact</p>
+        <h2>Get in touch</h2>
+        <p class="section-lede">Email is the most reliable way to reach me — for corrections, reproducibility questions, or shared interests.</p>
+      </header>
+      <div class="contact-card">
+        <div class="contact-row">
+          <div>
+            <p class="mini-label">Email</p>
+            <a class="contact-email" href="mailto:lxc-em5158@outlook.com">lxc-em5158@outlook.com</a>
+          </div>
+          <button class="copy-btn" type="button" data-copy="lxc-em5158@outlook.com" aria-live="polite"><span>Copy</span></button>
+        </div>
+        <div class="contact-links">
+          <a class="btn" href="https://github.com/LStar404" target="_blank" rel="noopener">GitHub <span class="arr" aria-hidden="true">↗</span></a>
+          <a class="btn" href="https://lstar404.github.io/hoshi-journal/" target="_blank" rel="noopener"><span lang="zh-CN">星间小记</span> · Blog <span class="arr" aria-hidden="true">↗</span></a>
+          <a class="btn" href="#papers">Back to papers <span class="arr" aria-hidden="true">↑</span></a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <p>© 2026 Xingchen Liu · School of Mathematics, Sichuan University</p>
+    <p>Last updated December 2026 · <a href="#top">Back to top ↑</a></p>
+  </div>
+</footer>
+
+<script>
+  (function () {
+    var root = document.documentElement;
+    var btn = document.getElementById("theme-toggle");
+    function syncLabel() {
+      if (btn) btn.setAttribute("aria-label", root.getAttribute("data-theme") === "dark" ? "Switch to light theme" : "Switch to dark theme");
+    }
+    if (btn) {
+      syncLabel();
+      btn.addEventListener("click", function () {
+        var next = root.getAttribute("data-theme") === "dark" ? "light" : "dark";
+        root.setAttribute("data-theme", next);
+        try { localStorage.setItem("xl-theme", next); } catch (e) {}
+        syncLabel();
+      });
+    }
+    document.querySelectorAll("[data-copy]").forEach(function (b) {
+      b.addEventListener("click", function () {
+        var text = b.getAttribute("data-copy");
+        var span = b.querySelector("span");
+        function done() {
+          span.textContent = "Copied";
+          b.classList.add("is-copied");
+          setTimeout(function () { span.textContent = "Copy"; b.classList.remove("is-copied"); }, 1800);
+        }
+        function fallback() {
+          var ta = document.createElement("textarea");
+          ta.value = text;
+          ta.setAttribute("readonly", "");
+          ta.style.position = "fixed";
+          ta.style.opacity = "0";
+          document.body.appendChild(ta);
+          ta.select();
+          try { document.execCommand("copy"); done(); } catch (e) {}
+          document.body.removeChild(ta);
+        }
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(text).then(done, fallback);
+        } else { fallback(); }
+      });
+    });
+  })();
+</script>
+</body>
+</html>
